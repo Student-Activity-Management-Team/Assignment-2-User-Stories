@@ -40,6 +40,12 @@ Acceptance criteria define the conditions that must be satisfied for a user stor
 - **When:** The admin approves the request.
 - **Then:** The student status should change to approved.
 
+### US-7: View Participation Reports
+
+- **Given:** The admin is logged in.
+- **When:** The admin opens the participation reports page.
+- **Then:** The system should display student participation details and total participants.
+
 ## Conclusion
 
 These acceptance criteria help verify that each user story meets its expected requirements.
